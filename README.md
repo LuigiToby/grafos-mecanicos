@@ -1,5 +1,5 @@
 # Grafos Mecánicos
 
-Graph cycles and planar linkages, applied to the EEZYbotARM mechanism.
+Graph-based modeling of planar mechanisms, illustrated with kinematic and dynamic simulations of the EEZYbotARM.
 
 [Project site (English)](https://luisarodrigueza.com/grafos-mecanicos/?lang=en) · [Página del proyecto (español)](https://luisarodrigueza.com/grafos-mecanicos/?lang=es)
