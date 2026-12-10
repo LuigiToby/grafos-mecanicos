@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="web-assets/portfolio.css" />
   <script src="web-assets/theme.js" defer></script>
   <script src="web-assets/language.js" defer></script>
+  <script src="web-assets/preview.js" defer></script>
 </head>
 <body class="portfolio-content" data-site-copy>
 <div class="site">
@@ -29,14 +30,33 @@
     </div>
   </header>
   <main class="page-content project-content">
-    <a class="page-back" href="https://luisarodrigueza.com/projects/grafos-mecanicos/" data-es-href="https://luisarodrigueza.com/projects/grafos-mecanicos/es/" data-es="← Ficha del portafolio">← Portfolio entry</a>
+    <a class="page-back" href="https://luisarodrigueza.com/projects/" data-es-href="https://luisarodrigueza.com/projects/es/" data-es="← Proyectos">← Projects</a>
     <div class="project-list">
       <header class="article-header project-heading">
         <p class="section-label">MATE 1018 · Universidad de los Andes · 2026-2</p>
         <h1 class="page-title" data-es="Grafos Mecánicos">Mechanical Graphs</h1>
         <p class="page-desc" data-es="Materiales del proyecto sobre ciclos y cierres de mecanismos planares aplicados al EEZYbotARM.">Graph cycles and closed-loop constraints applied to the planar EEZYbotARM mechanism.</p>
+        <a class="portfolio-action portfolio-action-secondary" href="#resources" data-es="Abrir materiales del proyecto">Open project resources</a>
       </header>
-      <nav class="item-list" aria-label="Project resources">
+      <section class="project-list index-header" aria-labelledby="demo-heading">
+        <h2 id="demo-heading" class="section-label" data-es="Animaciones">Animations</h2>
+        <div class="portfolio-support">
+        <figure class="portfolio-demo">
+          <video controls loop muted playsinline preload="none" poster="web-assets/media/cuatro-barras.webp" width="496" height="346" aria-labelledby="demo-title-1">
+            <source src="web-assets/media/cuatro-barras.mp4" type="video/mp4" />
+            <a href="web-assets/media/cuatro-barras.mp4" data-es="Descargar animación">Download animation</a>
+          </video>
+          <figcaption class="portfolio-demo-caption">
+            <div>
+              <strong id="demo-title-1" data-es="Mecanismo de cuatro barras">Four-bar linkage</strong>
+              <span data-es="Los eslabones móviles giran mientras la barra inferior permanece fija.">Three moving links form a closed loop with the fixed ground link.</span>
+            </div>
+            <button type="button" class="portfolio-demo-play" aria-labelledby="demo-play-1 demo-title-1" hidden><span id="demo-play-1" hidden data-es="Reproducir">Play</span></button>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <nav id="resources" class="item-list" aria-label="Project resources">
         <a class="item-entry" href="cuaderno.html">
           <div>
             <div class="item-title" data-es="Cuaderno con animaciones">Animated notebook (Spanish)</div>
