@@ -1,107 +1,99 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Notebook, report, and presentation for the Mechanical Graphs project." />
-  <title data-es="Grafos Mecánicos — Materiales">Mechanical Graphs — Project Resources</title>
-  <link rel="canonical" href="https://luisarodrigueza.com/grafos-mecanicos/" />
-  <link rel="stylesheet" href="web-assets/style.css" />
-  <link rel="stylesheet" href="web-assets/portfolio.css" />
-  <script src="web-assets/theme.js" defer></script>
-  <script src="web-assets/language.js" defer></script>
-  <script src="web-assets/preview.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-es="Grafos Mecánicos">Mechanical Graphs</title>
+<link rel="canonical" href="https://luisarodrigueza.com/grafos-mecanicos/">
+<script src="web-assets/language.js" defer></script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#171717;font-family:Helvetica,Arial,sans-serif}
+main{max-width:900px;margin:auto;padding:72px 30px 48px}
+.project-header{margin-bottom:42px}
+.course{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#595959}
+h1{margin:.14em 0 .24em;font-size:clamp(2.6rem,8vw,4.5rem);letter-spacing:-.055em;line-height:1}
+.intro{max-width:600px;color:#505050;line-height:1.55}
+ul{list-style:none;margin:0;padding:0;border-top:1px solid #d5d5d5}
+li{border-bottom:1px solid #d5d5d5}
+.resources a{display:grid;grid-template-columns:64px 1fr auto;align-items:center;gap:16px;padding:17px 6px;color:inherit;text-decoration:none}
+.resources a:hover{background:#f6f6f5}
+.resources a:focus-visible{outline:2px solid #235587;outline-offset:-2px}
+.format,.action{font: .8rem ui-monospace,monospace;color:#595959}
+.label{font-size:1.06rem;font-weight:600}
+footer{margin-top:40px;color:#595959;font-size:.88rem}
+@media(max-width:550px){main{padding:38px 18px}.resources a{grid-template-columns:48px 1fr auto;gap:9px}.action{font-size:.72rem}}
+
+.portfolio-header { border-bottom: 1px solid #ddd; }
+.portfolio-header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 900px;
+    margin: 0 auto;
+    min-height: 56px;
+    padding: 0 30px;
+}
+.portfolio-back { color: inherit; font-size: .875rem; text-decoration: none; }
+.portfolio-back:hover { text-decoration: underline; }
+.portfolio-language { display: flex; gap: .3rem; }
+.portfolio-language button {
+    padding: .5rem;
+    border: 0;
+    background: transparent;
+    color: #595959;
+    font: .8rem ui-monospace, monospace;
+    cursor: pointer;
+}
+.portfolio-language button[aria-pressed="true"] {
+    color: #171717;
+    text-decoration: underline;
+    text-underline-offset: .25em;
+}
+@media (max-width: 600px) {
+    .portfolio-header-inner { padding-inline: 20px; }
+}
+
+.motion { max-width: 510px; margin: 0 0 42px; }
+.motion video { display: block; width: 100%; height: auto; background: #fff; border: 1px solid #ddd; }
+.motion figcaption { margin-top: .6rem; line-height: 1.45; color: #505050; font-size: .9rem; }
+</style>
 </head>
-<body class="portfolio-content" data-site-copy>
-<div class="site">
-  <header class="site-header">
-    <div class="header-inner">
-      <a href="./" class="header-name">Grafos Mecánicos</a>
-      <nav class="header-nav">
-        <a href="https://luisarodrigueza.com/" class="nav-link" data-es="Portafolio">Portfolio</a>
-      </nav>
-      <div class="header-controls">
-        <button type="button" id="mode-toggle" class="ctrl-btn" aria-label="Light theme" aria-pressed="false" hidden>○</button>
-        <nav class="portfolio-language" aria-label="Language">
-          <button type="button" class="ctrl-btn" data-site-copy-language="en" lang="en" hidden>EN</button>
-          <button type="button" class="ctrl-btn" data-site-copy-language="es" lang="es" hidden>ES</button>
-        </nav>
-      </div>
-    </div>
-  </header>
-  <main class="page-content project-content">
-    <a class="page-back" href="https://luisarodrigueza.com/projects/" data-es-href="https://luisarodrigueza.com/projects/es/" data-es="← Proyectos">← Projects</a>
-    <div class="project-list">
-      <header class="article-header project-heading">
-        <p class="section-label">MATE 1018 · Universidad de los Andes · 2026-2</p>
-        <h1 class="page-title" data-es="Grafos Mecánicos">Mechanical Graphs</h1>
-        <p class="page-desc" data-es="Materiales del proyecto sobre ciclos y cierres de mecanismos planares aplicados al EEZYbotARM.">Graph cycles and closed-loop constraints applied to the planar EEZYbotARM mechanism.</p>
-        <a class="portfolio-action portfolio-action-secondary" href="#resources" data-es="Abrir materiales del proyecto">Open project resources</a>
-      </header>
-      <section class="project-list index-header" aria-labelledby="demo-heading">
-        <h2 id="demo-heading" class="section-label" data-es="Animaciones">Animations</h2>
-        <div class="portfolio-support">
-        <figure class="portfolio-demo">
-          <video controls loop muted playsinline preload="none" poster="web-assets/media/cuatro-barras.webp" width="496" height="346" aria-labelledby="demo-title-1">
-            <source src="web-assets/media/cuatro-barras.mp4" type="video/mp4" />
-            <a href="web-assets/media/cuatro-barras.mp4" data-es="Descargar animación">Download animation</a>
-          </video>
-          <figcaption class="portfolio-demo-caption">
-            <div>
-              <strong id="demo-title-1" data-es="Mecanismo de cuatro barras">Four-bar linkage</strong>
-              <span data-es="Los eslabones móviles giran mientras la barra inferior permanece fija.">Three moving links form a closed loop with the fixed ground link.</span>
-            </div>
-            <button type="button" class="portfolio-demo-play" aria-labelledby="demo-play-1 demo-title-1" hidden><span id="demo-play-1" hidden data-es="Reproducir">Play</span></button>
-          </figcaption>
-        </figure>
-        </div>
-      </section>
-      <nav id="resources" class="item-list" aria-label="Project resources">
-        <a class="item-entry" href="cuaderno.html">
-          <div>
-            <div class="item-title" data-es="Cuaderno con animaciones">Animated notebook (Spanish)</div>
-            <div class="item-desc" data-es="Cierres, cinemática y simulaciones del movimiento.">Loop-closure equations, kinematics, and motion simulations.</div>
-          </div>
-          <span class="item-meta">HTML</span>
-        </a>
-        <a class="item-entry" href="documentos/LuisAlejandroRodriguez_grafos_mecanicos.pdf">
-          <div>
-            <div class="item-title" data-es="Documento final">Final report</div>
-          </div>
-          <span class="item-meta">PDF</span>
-        </a>
-        <a class="item-entry" href="Grafos_mecanicos.ipynb" download>
-          <div>
-            <div class="item-title" data-es="Descargar cuaderno de Python">Download the Python notebook</div>
-          </div>
-          <span class="item-meta">IPYNB</span>
-        </a>
-        <a class="item-entry" href="presentacion/Grafos_Mecanicos.pdf">
-          <div>
-            <div class="item-title" data-es="Presentación">Presentation</div>
-          </div>
-          <span class="item-meta">PDF</span>
-        </a>
-        <a class="item-entry" href="presentacion/Grafos_Mecanicos.pptx" download>
-          <div>
-            <div class="item-title" data-es="Descargar presentación con animaciones">Download the animated presentation</div>
-          </div>
-          <span class="item-meta">PPTX</span>
-        </a>
-        <a class="item-entry" href="documentos/propuesta.pdf">
-          <div>
-            <div class="item-title" data-es="Propuesta del proyecto">Project proposal</div>
-          </div>
-          <span class="item-meta">PDF</span>
-        </a>
-      </nav>
-    </div>
-  </main>
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <a class="footer-text" href="https://luisarodrigueza.com/">Luis Alejandro Rodríguez Arenas</a>
-    </div>
-  </footer>
-</div>
+<body data-site-copy>
+<header class="portfolio-header">
+  <div class="portfolio-header-inner">
+    <a class="portfolio-back" href="https://luisarodrigueza.com/" data-es="← Portafolio">← Portfolio</a>
+    <nav class="portfolio-language" aria-label="Language / Idioma">
+      <button type="button" data-site-copy-language="en" lang="en" hidden>EN</button>
+      <button type="button" data-site-copy-language="es" lang="es" hidden>ES</button>
+    </nav>
+  </div>
+</header>
+<main>
+<header class="project-header">
+  <div class="course">Universidad de los Andes · MATE 1018 · 2026-2</div>
+  <h1 data-es="Grafos Mecánicos">Mechanical Graphs</h1>
+  <p class="intro" data-es="Proyecto de Teoría de Grafos sobre la representación de mecanismos planares, la construcción de cierres a partir de ciclos y su aplicación al EEZYbotARM.">A graph theory project on modeling planar mechanisms and deriving closed-loop constraints for the EEZYbotARM.</p>
+</header>
+<figure class="motion">
+  <video controls muted loop playsinline preload="none" poster="web-assets/media/eezybotarm.webp"
+         width="510" height="510" aria-labelledby="eezybotarm-caption">
+    <source src="web-assets/media/eezybotarm.mp4" type="video/mp4">
+    <a href="web-assets/media/eezybotarm.mp4" data-es="Abrir animación del EEZYbotARM">Open the EEZYbotARM animation</a>
+  </video>
+  <figcaption id="eezybotarm-caption" data-es="EEZYbotARM · Simulación dinámica del movimiento con torque aplicado a los dos actuadores.">EEZYbotARM · Dynamic simulation of the mechanism with torque applied at both actuators.</figcaption>
+</figure>
+<nav class="resources" aria-label="Project resources / Material del proyecto">
+<ul>
+  <li><a href="documentos/propuesta.pdf"><span class="format">PDF</span><span class="label" data-es="Propuesta del proyecto">Project proposal</span><span class="action" data-es="Abrir ↗">Open ↗</span></a></li>
+  <li><a href="documentos/LuisAlejandroRodriguez_grafos_mecanicos.pdf"><span class="format">PDF</span><span class="label" data-es="Documento final">Final report</span><span class="action" data-es="Abrir ↗">Open ↗</span></a></li>
+  <li><a href="Grafos_mecanicos.ipynb" download><span class="format">IPYNB</span><span class="label" data-es="Cuaderno de Python">Python notebook</span><span class="action" data-es="Descargar ↓">Download ↓</span></a></li>
+  <li><a href="cuaderno.html"><span class="format">HTML</span><span class="label" data-es="Cuaderno con animaciones">Animated notebook</span><span class="action" data-es="Abrir ↗">Open ↗</span></a></li>
+  <li><a href="presentacion/Grafos_Mecanicos.pptx" download><span class="format">PPTX</span><span class="label" data-es="PowerPoint con animaciones">Animated PowerPoint</span><span class="action" data-es="Descargar ↓">Download ↓</span></a></li>
+  <li><a href="presentacion/Grafos_Mecanicos.pdf"><span class="format">PDF</span><span class="label" data-es="Presentación en PDF">PDF presentation</span><span class="action" data-es="Abrir ↗">Open ↗</span></a></li>
+</ul>
+</nav>
+<footer data-es="Luis Alejandro Rodríguez Arenas · Teoría de Grafos">Luis Alejandro Rodríguez Arenas · Graph Theory</footer>
+</main>
 </body>
 </html>
